@@ -41,3 +41,5 @@ SPECTACULAR_SETTINGS = {
     'VERSION': '1.0.0',
     'SWAGGER_UI_SETTINGS': {'persistAuthorization': True},
 }
+
+TEMPLATES = [{'BACKEND': 'django.template.backends.django.DjangoTemplates', 'APP_DIRS': True}]
