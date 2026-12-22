@@ -33,3 +33,11 @@ REST_FRAMEWORK.update({
     'DEFAULT_PAGINATION_CLASS': 'rest_framework.pagination.PageNumberPagination',
     'PAGE_SIZE': 5,
 })
+
+REST_FRAMEWORK['DEFAULT_SCHEMA_CLASS'] = 'drf_spectacular.openapi.AutoSchema'
+SPECTACULAR_SETTINGS = {
+    'TITLE': 'API строительной компании',
+    'DESCRIPTION': 'Клиенты, строительные проекты и работы',
+    'VERSION': '1.0.0',
+    'SWAGGER_UI_SETTINGS': {'persistAuthorization': True},
+}
